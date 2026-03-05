@@ -1,0 +1,51 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.12/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.12",
+  "version": "1.0.1",
+
+  "id": "73f6d1da-cdb4-4c13-9a31-e65376e1dd9c",
+
+  "name": {
+    "short": "Botly",
+    "full": "Botly Meeting Notetaker"
+  },
+
+  "developer": {
+    "name": "Botly",
+    "mpnId": "",
+    "websiteUrl": "https://botly.io",
+    "privacyUrl": "https://botly.io/privacy",
+    "termsOfUseUrl": "https://botly.io/terms"
+  },
+
+  "description": {
+    "short": "AI meeting notetaker",
+    "full": "Botly joins Teams meetings and generates structured meeting minutes."
+  },
+
+  "icons": {
+    "outline": "icon-outline.png",
+    "color": "icon-color.png"
+  },
+
+  "accentColor": "#1F4E79",
+
+  "bots": [
+    {
+      "botId": "73f6d1da-cdb4-4c13-9a31-e65376e1dd9c",
+      "scopes": [
+        "personal",
+        "team",
+        "groupchat"
+      ],
+      "supportsFiles": false,
+      "isNotificationOnly": false,
+      "supportsCalling": true,
+      "supportsVideo": false
+    }
+  ],
+
+  "validDomains": [
+    "ngrok-free.app"
+  ]
+}
